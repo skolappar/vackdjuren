@@ -397,8 +397,9 @@ function drawHund(wa, t) {
   ctx.beginPath(); ctx.ellipse(0, -40, 42, 26, 0, 0, Math.PI * 2); ctx.stroke();
 
   const hx = 30 + wa * 6, hy = -34 - wa * 28;
-  el(hx - 14, hy + 4, 9, 15, '#96603a', 0.25 + Math.sin(t * 3) * 0.05 * wa);
   ci(hx, hy, 18, '#c8834f');
+  /* långt, hängande öra ovanpå huvudet – så att den sovande hunden inte ser ut som en björn */
+  el(hx - 10, hy + 6, 8, 17, '#7a4a2a', 0.3 + Math.sin(t * 3) * 0.05 * wa);
   el(hx + 12, hy + 5, 11, 8, '#e2b78c');
   ci(hx + 19, hy + 3, 3.2, '#3b2c28');
   if (wa > 0.5) {
